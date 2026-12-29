@@ -1,0 +1,9 @@
+project: savantenvs/cute
+target: cute_utils
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cute_utils/testsuite
+cmds:
+  - cmd: /mayhem/cute_utils
+    libfuzzer: true
+    timeout: 5

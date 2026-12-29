@@ -1,0 +1,9 @@
+project: savantenvs/cute
+target: cute_jsonschema
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cute_jsonschema/testsuite
+cmds:
+  - cmd: /mayhem/cute_jsonschema
+    libfuzzer: true
+    timeout: 5
